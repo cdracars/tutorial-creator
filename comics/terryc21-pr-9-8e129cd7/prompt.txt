@@ -1,0 +1,9 @@
+Use case: illustration-story. Asset: original finished GitHub cartoon for terryc21/tutorial-creator PR #9 "Add Codex skill compatibility".
+Three horizontal panels, clean hand-inked watercolor, cozy classroom workshop. Two original little learner robots, one blue with a small name badge "Codex", one orange with name badge "Claude Code", and a human teacher. No proprietary character design or logos.
+Ground truth: This PR adds Codex installation/invocation docs and UI metadata, makes follow-up invocation portable, and keeps existing .claude/ learning-state paths so both agents share progress and vocabulary. It is additive compatibility, not a storage migration.
+Title exactly "tutorial-creator PR #9".
+Panel1: Blue robot arrives dragging a huge empty filing cabinet toward the classroom. Blue robot asks exactly "New assistant. New filing system?"
+Panel2: Teacher stops the cabinet and points both robots toward one existing well-used shared binder. Binder label exactly "Learning progress". Teacher says exactly "Same progress. Same vocabulary."
+Panel3: Both robots sit happily at the same desk sharing the binder. At the classroom door are two small doorbell buttons, blue button label exactly "$tutorial-creator", orange button label exactly "Claude Code". Teacher says exactly "New doorbell. Same homework."
+Footer exactly "Portable invocations; existing learning state preserved."
+Large legible text, clear speech tails, expressive characters, strong visual joke with oversized unnecessary cabinet parked outside. The buttons are cartoon labels, not a claim both are literal commands. No actual lesson content, personal state, secrets, test counts, deployment/merge/approval or green CI badges. No data migration or duplicate state being created.
